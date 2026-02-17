@@ -1,0 +1,16 @@
+{
+  "total_original_samples": 1325,
+  "random_seed": 42,
+  "model_used_for_paraphrasing": "gpt-4o-mini",
+  "timestamp": "2026-02-17T10:23:25.897120",
+  "train_sizes": {
+    "small": 200,
+    "medium": 500,
+    "large": 1000
+  },
+  "test_sizes": {
+    "small": 40,
+    "medium": 100,
+    "large": 200
+  }
+}
